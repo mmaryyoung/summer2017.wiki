@@ -1,4 +1,4 @@
-Welcome to the summer2017 wiki!
+Welcome to the summer2017 wiki! Below is the primitive description of a few main files in this repository. Further update is on the way. 
 
 This project aims to classify music genres using neural networks. 
 ## Preprocessing
